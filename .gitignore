@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Media files
+*.mp4
+*.mp3
+*.avi
+*.mov
+
+# Large data files
+*.csv
+*.json
+*.xlsx
+
+# VSCode settings
+.vscode/
